@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+body {
+  background-color: black;
+  color: orange;
+}
+h1 {
+  font-family: 'Permanent Marker', cursive;
+  color: #69360c;
+  font-size: 3.5rem;
+  color: orange;
+  text-shadow: 0 0 10px orange, 0 0 20px orange, 0 0 30px red;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px orange, 0 0 20px orange, 0 0 30px red;
+  }
+  to {
+    text-shadow: 0 0 20px yellow, 0 0 30px orange, 0 0 40px red;
+  }
+}
+h1 {
+  text-align: center;
+}
+
+p {
+  text-align: justify;
+}
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+.container-galeria {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px; 
+  flex-wrap: wrap;
+}
+
+.image-card {
+  width: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow:
+    0 0 15px rgba(128, 0, 128, 0.6),
+    0 0 30px rgba(75, 0, 130, 0.4),
+    0 0 45px rgba(255, 0, 255, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.image-card:hover {
+  transform: scale(1.05);
+}
+
+.image-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+
+.meu-botao {
+  background-color: #00eb37; /* Verde padrão */
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow:
+    0 0 10px rgba(0, 255, 0, 0.4),
+    0 0 20px rgba(5, 255, 5, 0.3),
+    0 0 30px rgba(6, 255, 6, 0.2);
+  transition: all 0.3s ease;
+}
+
+.meu-botao:hover:hover {
+  background-color: #34d058; /* Verde mais vibrante */
+  transform: scale(1.05);
+  box-shadow:
+    0 0 15px rgba(0, 255, 0, 0.6),
+    0 0 25px rgba(0, 200, 0, 0.5),
+    0 0 35px rgba(0, 128, 0, 0.4);
+}
+.botao-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.secao-prints {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  scroll-margin-top: 100px; /* para compensar cabeçalhos fixos, se houver */
+}
+
+.print-img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow:
+    0 0 15px rgba(3, 255, 24, 0.6),
+    0 0 30px rgba(33, 163, 0, 0.4),
+    0 0 45px rgba(21, 255, 0, 0.3);
+}
+.explicacao-halloween {
+  background-color: #1a1a1a;
+  color: #f8f8f8;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 40px auto 20px;
+  max-width: 700px;
+  box-shadow:
+    0 0 15px rgba(128, 0, 128, 0.4),
+    0 0 25px rgba(255, 0, 255, 0.2);
+  font-family: 'Arial', sans-serif;
+}
+
+.explicacao-halloween h2 {
+  color: #ff66cc;
+  margin-top: 0;
+}
+
+.explicacao-halloween ul {
+  padding-left: 20px;
+}
+
+.explicacao-halloween li {
+  margin-bottom: 10px;
+}
+.explicacao-halloween p,
+.explicacao-halloween li {
+  font-family: 'Special Elite', cursive;
+  font-size: 1.1rem;
+  color: #ffccff;
+}
+.exemplos-halloween {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card-exemplo {
+  width: 280px;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow:
+    0 0 15px rgba(255, 154, 2, 0.4),
+    0 0 25px rgba(250, 157, 36, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.card-exemplo:hover {
+  transform: scale(1.05);
+}
+
+.card-exemplo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.texto-exemplo {
+  padding: 15px;
+  color: #f19e03;
+  font-family: 'Special Elite', cursive;
+}
+
+.texto-exemplo h3 {
+  margin-top: 0;
+  color: #da5000;
+}
+.esqueleto {
+  position: fixed;
+  bottom: 0;
+  width: 120px;
+  z-index: 999;
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+.esqueleto.esquerda {
+  left: 0;
+}
+
+.esqueleto.direita {
+  right: 0;
+  transform: scaleX(-1); /* espelha o esqueleto para parecer que estão se olhando */
+}
+
+@keyframes flutuar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+.gif-canto {
+  position: fixed;
+  top: 0;
+  width: 200px;
+  z-index: 999;
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+/* Canto esquerdo */
+.topo-esquerda {
+  left: 0;
+}
+
+/* Canto direito */
+.topo-direita {
+  right: 0;
+  transform: scaleX(-1); /* espelha horizontalmente */
+}
+
+/* Animação suave */
+@keyframes flutuar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+  100% { transform: translateY(0); }
+}
+
+
+
+
